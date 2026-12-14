@@ -289,6 +289,21 @@ class App extends Component {
         </h2>
       </div>
 
+      <a className="jdec-banner" href={translate("app.jdec_banner.url")}>
+        <span>{translate("app.jdec_banner.label")}</span>
+        <span className="jdec-banner-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M6 18 18 6M9 6h9v9"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </span>
+      </a>
+
       {children}
     </div>
   );

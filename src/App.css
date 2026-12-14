@@ -23,6 +23,52 @@
   cursor: pointer;
 }
 
+.jdec-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: calc(100% - 32px);
+  margin: 0 auto 24px;
+  padding: 7px 7px 7px 16px;
+  border: 1px solid #dce2ea;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(15, 35, 60, 0.06);
+  color: #203750;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.jdec-banner-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #eaf2fb;
+  color: #245889;
+}
+
+.jdec-banner:hover {
+  border-color: #9fb8d4;
+  background: #f8fbff;
+}
+
+.jdec-banner:hover .jdec-banner-icon {
+  background: #d9e9fa;
+}
+
+.jdec-banner:focus-visible {
+  outline: 2px solid #245889;
+  outline-offset: 3px;
+}
+
 .search {
   display: flex;
   flex-direction: column;

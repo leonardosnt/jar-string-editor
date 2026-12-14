@@ -23,6 +23,10 @@
     "debounce_rate": "Taxa de atualização da pesquisa (ms)"
   },
   "app": {
+    "jdec_banner": {
+      "label": "Experimente o novo JAR String Editor no JDec",
+      "url": "https://jdec.app/pt-br/jar-string-editor"
+    },
     "collecting_strings": "Coletando strings... {{progress}}% ({{numDone}}/{{numClasses}} classes)",
     "created_by": "Criado com muito {{coffee}} por {{link}}.",
     "search": "Pesquisar",

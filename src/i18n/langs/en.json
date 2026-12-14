@@ -23,6 +23,10 @@
     "debounce_rate": "Search refresh rate (ms)"
   },
   "app": {
+    "jdec_banner": {
+      "label": "Try the new JAR String Editor on JDec",
+      "url": "https://jdec.app/jar-string-editor"
+    },
     "collecting_strings": "Collecting strings... {{progress}}% ({{numDone}}/{{numClasses}} classes)",
     "created_by": "Created with a lot of {{coffee}} by {{link}}.",
     "search": "Search",
